@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ЗАМЕНИТЕ-НА-ВАШ-ДОМЕН.vercel.app/sitemap.xml
